@@ -1,0 +1,121 @@
+.task-item-row {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #eee;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 100px;
+}
+
+.col-text {
+  flex: 1;
+  padding-right: 20px;
+  padding-left: 50px;
+  text-align: left;
+}
+
+.col-date {
+  width: 120px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.col-status {
+  width: 150px;
+}
+
+.col-delete {
+  width: 100px;
+  text-align: right;
+  padding-right: 50px;
+}
+
+.status-select {
+  width: 130px;
+  padding: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.status-select.planned {
+  background-color: #f8d7da;
+}
+
+.status-select.in-progress {
+  background-color: #fff3cd;
+}
+
+.status-select.done {
+  background-color: #d4edda;
+}
+
+.delete-btn {
+  padding: 5px 12px;
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-done {
+  color: #ccc;
+}
+
+.col-priority {
+  width: 100px;
+  margin-right: 10px;
+}
+
+.priority-select {
+  padding: 4px;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.priority-select {
+  border-left: 5px solid;
+}
+
+.priority-select.high {
+  border-left-color: #ff4d4d;
+}
+.priority-select.normal {
+  border-left-color: #ffd700;
+}
+.priority-select.low {
+  border-left-color: #2ecc71;
+}
+
+.col-due-date {
+  width: 150px;
+  margin: 0 10px;
+}
+
+.due-date-input {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 5px;
+  font-family: inherit;
+  cursor: pointer;
+  background-color: #fff;
+}
+
+.due-date-input:hover {
+  border-color: #667eea;
+}
+
+.task-item-row {
+  padding: 10px 20px;
+}
+
+.text-overdue {
+  color: #e74c3c !important;
+  font-weight: bold;
+}
+
+.task-item-row.overdue {
+  background-color: #fff5f5;
+}
