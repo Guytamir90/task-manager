@@ -1,70 +1,39 @@
-# Getting Started with Create React App
+# React Task Management Dashboard 📊
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A professional, data-driven task management application built with **React**, featuring dynamic visualization, robust data validation, and a seamless user experience.
 
-## Available Scripts
+### 🚀 Key Features
 
-In the project directory, you can run:
+* **Interactive Data Visualization:**
+    * Integrated **Recharts (Pie Chart)** providing a real-time visual breakdown of task distribution by status (Planned, In Progress, Done).
+    * Dynamic chart animations and updates reflecting the current state of the task list.
 
-### `npm start`
+* **Advanced Data Validation & UX:**
+    * **Input Constraints:** Prevents empty task submissions and enforces a 100-character limit to ensure data integrity.
+    * **Duplicate Detection:** Smart logic to identify and alert the user if a task with the same name already exists.
+    * **Safe Deletion:** Built-in confirmation dialogs to prevent accidental data loss.
+    * **User Notifications:** Instant feedback for validation errors or successful actions.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* **Complex Sorting & Filtering Engine:**
+    * **Multi-Criteria Sorting:** Custom algorithms to sort tasks by **Priority Weights** (High, Normal, Low), **Due Date**, **Creation Date**, and **Status**.
+    * **Real-time Filtering:** Dynamic toolbar to instantly filter tasks by their execution state.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+* **Responsive UI & Visual Cues:**
+    * **Conditional Rendering:** Dynamic color-coding and UI changes based on task priority (High/Medium/Low) and status.
+    * **Overdue Tracking:** Real-time logic that automatically highlights and flags tasks that have passed their deadline.
+    * **Modern Styling:** Built with **Styled-components** for a clean, modular, and maintainable CSS-in-JS architecture.
 
-### `npm test`
+* **External API & Persistence:**
+    * **Live Weather Widget:** Fetches real-time weather data via **REST API (Open-Meteo)**, with city selection functionality.
+    * **Data Persistence:** Full integration with **LocalStorage** to save tasks and user preferences (like the selected city) across browser sessions.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🛠 Tech Stack
 
-### `npm run build`
+* **Frontend:** React.js (ES6+)
+* **Styling:** Styled-components
+* **Charts:** Recharts
+* **APIs:** Open-Meteo API
+* **Storage:** LocalStorage API
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+*Developed as part of the Full-Stack Software Development Program.*
